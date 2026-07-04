@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<head>
+    <title>Workshop3_2</title>
+</head>
+<body>
+
+<h1>fruit market</h1>
+
+<script>
+
+let fruit=["ส้มโอ","มะม่วง","ทุเรียน","แตงโม","มะพร้าว"];
+let price=[80,50,159,60,20];
+let unit=["ลูก","โล","โล","ลูก","ลูก"];
+let qty=[5,3,4,8,7];
+
+let image=[
+    "images/som.png",
+    "images/mamuang.png",
+    "images/turain.png",
+    "images/tangmo.png",
+    "images/mapraw.png"
+];
+
+let totalAll=0;
+
+document.write("<table border='1'>");
+document.write("<tr>");
+document.write("<th>ผลไม้</th>");
+document.write("<th>หน่วย</th>");
+document.write("<th>จำนวน</th>");
+document.write("<th>ราคา</th>");
+document.write("<th>รวม</th>");
+document.write("</tr>");
+
+for(let i=0;i<fruit.length;i++){
+
+    let total=price[i]*qty[i];
+    totalAll+=total;
+
+    document.write("<tr>");
+    document.write("<td><img src='"+image[i]+"' width='100'><br>"+fruit[i]+"</td>");
+    document.write("<td>"+unit[i]+"</td>");
+    document.write("<td>"+qty[i]+"</td>");
+    document.write("<td>"+price[i]+"</td>");
+    document.write("<td>"+total+"</td>");
+    document.write("</tr>");
+}
+
+document.write("</table>");
+document.write("<h2>รวมทั้งหมด "+totalAll+" บาท</h2>");
+
+</script>
+
+</body>
+</html>
